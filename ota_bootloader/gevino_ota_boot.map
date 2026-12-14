@@ -1,0 +1,73 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+ .data          0x00000000        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+ .bss           0x00000000        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+ .comment       0x00000000       0x7f C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00002000         0x00004000         xr
+RAM              0x20000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+
+.text           0x00002000       0x70
+ *(.vectors)
+ .vectors       0x00002000       0x40 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+                0x00002000                boot_vectors
+ *(.text*)
+ .text.dummy_handler
+                0x00002040        0x2 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+ *fill*         0x00002042        0x2 
+ .text.Reset_Handler
+                0x00002044       0x2c C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+                0x00002044                Reset_Handler
+ *(.rodata*)
+                0x00002070                . = ALIGN (0x4)
+                0x00002070                _etext = .
+
+.glue_7         0x00002070        0x0
+ .glue_7        0x00002070        0x0 linker stubs
+
+.glue_7t        0x00002070        0x0
+ .glue_7t       0x00002070        0x0 linker stubs
+
+.vfp11_veneer   0x00002070        0x0
+ .vfp11_veneer  0x00002070        0x0 linker stubs
+
+.v4_bx          0x00002070        0x0
+ .v4_bx         0x00002070        0x0 linker stubs
+
+.iplt           0x00002070        0x0
+ .iplt          0x00002070        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+
+.igot.plt       0x00002070        0x0
+ .igot.plt      0x00002070        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+
+.ramfunc        0x20000000      0x190 load address 0x00002070
+                0x20000000                _sramfunc = .
+ *(.ramfunc*)
+ .ramfunc       0x20000000      0x190 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+                0x20000190                . = ALIGN (0x4)
+                0x20000190                _eramfunc = .
+
+.rel.dyn        0x20000190        0x0 load address 0x00002200
+ .rel.iplt      0x20000190        0x0 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
+
+/DISCARD/
+ *(.bss*)
+ *(.data*)
+ *(.ARM.exidx*)
+ *(.comment*)
+OUTPUT(C:\Users\Maxym.Oboyshev\source\repos\ParkO_V3\branches\dev\Development\CORPI\Devices\Gevino\LibGevino\GevinoModbus_NPN_1.5\ota_bootloader\gevino_ota_boot.elf elf32-littlearm)
+
+.ARM.attributes
+                0x00000000       0x32
+ .ARM.attributes
+                0x00000000       0x32 C:\Users\MAXYM~1.OBO\AppData\Local\Temp\cccLP3Yt.o
